@@ -80,4 +80,4 @@ Si todo va bien, la página se recargará y verás un mensaje de éxito confirma
 
 [[img/formulario_2_reportar_actividad_mensaje_exito.png]]
 
-Para ambos formularios, si se cambia el valor del campo **Asistió?** a **No**, serás redirigido al formulario de **Reportar una Novedad**.
+Para ambos formularios, si se cambia el valor del campo **Asistió?** a **No**, serás redirigido al formulario de [[Reportar Novedad]].
