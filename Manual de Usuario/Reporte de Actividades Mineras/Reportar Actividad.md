@@ -36,12 +36,12 @@ Y le mostrará donde exactamente tuvo el(los) error(es):
 
 LLenamos los campos con la información correspondiente teniendo en cuenta que:
 
-	* Los campos que tienen **"*"** son obligatorios.
-	* El sistema no te dejará reportar dos veces la misma actividad en el mismo día a un mismo trabajador, se te notifica cuando se de el caso.
-	* Las actividades tienen cantidades mínimas y un máximas para su registro, se te notificará si no estás dentro del rango.
-	* Debes tener los permisos necesarios para asignar precios de actividades mineras.
-	* Hay rangos mínimos y máximos de tiempo para reportar las actividades, si no lo alcanzas no podrás reportar las actividades. A la fecha en que se escribió este manual **el mínimo es de 30 días antes de la fecha en curso y el máximo es de 2 días después de la fecha en curso**.
-	* Sólo se permiten letras y espacios en el campo comentario, se te notifica si das un formato incorrecto.
+* Los campos que tienen **"*"** son obligatorios.
+* El sistema no te dejará reportar dos veces la misma actividad en el mismo día a un mismo trabajador, se te notifica cuando se de el caso.
+* Las actividades tienen cantidades mínimas y un máximas para su registro, se te notificará si no estás dentro del rango.
+* Debes tener los permisos necesarios para asignar precios de actividades mineras.
+* Hay rangos mínimos y máximos de tiempo para reportar las actividades, si no lo alcanzas no podrás reportar las actividades. A la fecha en que se escribió este manual **el mínimo es de 30 días antes de la fecha en curso y el máximo es de 2 días después de la fecha en curso**.
+* Sólo se permiten letras y espacios en el campo comentario, se te notifica si das un formato incorrecto.
 
 [[img/formulario_reportar_actividad_estado_4.png]]
 
@@ -67,12 +67,12 @@ Al igual que con el formulario anterior, debemos seleccionar primero el trabajad
 
 Luego de seleccionar al trabajador la página se recargará y veremos los demás campos para registrar las actividades donde daremos la información requerida por cada campo teniendo en cuenta las mismas condiciones que en el formulario anterior:
 
-	* Los campos que tienen **"*"** son obligatorios.
-	* El sistema no te dejará reportar dos veces la misma actividad en el mismo día a un mismo trabajador, el sistema omitirá las actividades repetidas y guardará las que no se hayan registrado, se te notifica cuando se de el caso.
-	* Las actividades tienen cantidades mínimas y un máximas para su registro, se te notificará si no estás dentro del rango.
-	* Debes tener los permisos necesarios para cambiar precios de actividades mineras, pero siempre se verán así sea sólo de forma informativa.
-	* Hay rangos mínimos y máximos de tiempo para reportar las actividades, si no lo alcanzas no podrás reportar las actividades. A la fecha en que se escribió este manual **el mínimo es de 30 días antes de la fecha en curso y el máximo es de 2 días después de la fecha en curso**.
-	* Sólo se permiten letras y espacios en el campo comentario, se te notifica si das un formato incorrecto.
+* Los campos que tienen **"*"** son obligatorios.
+* El sistema no te dejará reportar dos veces la misma actividad en el mismo día a un mismo trabajador, el sistema omitirá las actividades repetidas y guardará las que no se hayan registrado, se te notifica cuando se de el caso.
+* Las actividades tienen cantidades mínimas y un máximas para su registro, se te notificará si no estás dentro del rango.
+* Debes tener los permisos necesarios para cambiar precios de actividades mineras, pero siempre se verán así sea sólo de forma informativa.
+* Hay rangos mínimos y máximos de tiempo para reportar las actividades, si no lo alcanzas no podrás reportar las actividades. A la fecha en que se escribió este manual **el mínimo es de 30 días antes de la fecha en curso y el máximo es de 2 días después de la fecha en curso**.
+* Sólo se permiten letras y espacios en el campo comentario, se te notifica si das un formato incorrecto.
 
 [[img/formulario_2_reportar_actividad_estado_2.png]]
 
