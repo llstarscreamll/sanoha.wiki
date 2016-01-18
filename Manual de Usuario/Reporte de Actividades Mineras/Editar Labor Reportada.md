@@ -12,6 +12,6 @@ El la vista de sólo lectura de la labor minera reportada damos clic al botón *
 
 [[img/editar_actividad_link_acceso_2.png]]
 
-Veremos el formulario de actualización de la labor reportada, el cual deberemos llenar teniendo en cuenta las mismas condiciones de [Reportar Labor Minera](Reportar-Labor.md)
+Veremos el formulario de actualización de la labor reportada, el cual deberemos llenar teniendo en cuenta las mismas condiciones de [Reportar Labor Minera](reportar_labor.md)
 
 ![Formulario de actualización de labor minera reportada](img/editar_actividad_link_acceso_2.png)
