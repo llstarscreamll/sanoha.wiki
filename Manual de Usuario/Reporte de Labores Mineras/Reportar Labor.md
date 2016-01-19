@@ -1,6 +1,6 @@
 Para registrar actividades mineras hay disponibles dos formularios, el primero para reportar actividades una a una y el segundo para reportar varias actividades a la vez, usar el que mejor convenga, a continuación veremos los dos formularios en cuestión:
 
-Para **reportar una actividad minera** damos clic al menú "Reporte de Actividades" de la barra de navegación y seguido dar clic en el submenú al proyecto asignado, para este ejemplo el usuario "Orlando" tiene asignado el "Proyecto Pinos":
+Para **reportar una labor minera** damos clic al menú "Reporte de Actividades" de la barra de navegación y seguido dar clic en el submenú al proyecto asignado, para este ejemplo el usuario "Orlando" tiene asignado el "Proyecto Pinos":
 
 [[img/link_reporte_de_actividades.png]]
 
@@ -81,3 +81,9 @@ Si todo va bien, la página se recargará y verás un mensaje de éxito confirma
 [[img/formulario_2_reportar_actividad_mensaje_exito.png]]
 
 Para ambos formularios, si se cambia el valor del campo **Asistió?** a **No**, serás redirigido al formulario de [[Reportar Novedad]].
+
+Ahora que has reportado una labor tal vez te interese:
+
+* [[Mover a Papelera Labor Reportada]]
+* [[Editar Labor Reportada]]
+* [[Ver Detalles de Labor Minera Reportada]]

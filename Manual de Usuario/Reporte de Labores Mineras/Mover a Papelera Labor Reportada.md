@@ -15,6 +15,26 @@ En la tabla que se muestra en la página le damos al consecutivo numérico de la
 
 El la vista de sólo lectura de la labor minera reportada damos clic al botón **Mover a Papelera**:
 
+[[img/mover_a_papelera_actividad_link_acceso_1.png]]
+
+Te aparecerá una ventana para que confirmes la acción a realizar:
+
+[[img/mover_a_papelera_actividad_link_acceso_1_confirmacion.png]]
+
+Si le das al botón **Cancelar** ninguna acción será realizada, si le das al botón confirmar el sistema te llevará al index o página de inicio de Reportes de Labores Mineras y te mostrará un mensaje de confirmación en la operación:
+
+[[img/mover_a_papelera_actividad_link_acceso_1_mensaje_exito.png]]
+
+Seguido notarás que el registro ya no aparece en la tabla, el registro quedó en la papelera.
+
 ## Mover a papelera varias labores a la vez
 
+Estando en el index o página de inicio de Reportes de Labores Mineras, seleccionamos uno o varios registros de la tabla haciendo clic en el casilla de verificación, seguido hacemos clic en el botón **Mover a Papelera**:
 
+[[img/mover_a_papelera_actividad_link_acceso_2_estado_1.png]]
+
+Se recargará la página y te mostrá notificación de confirmación:
+
+[[img/mover_a_papelera_actividad_link_acceso_2_confirmacion.png]]
+
+Notarás que los registros ya no están disponibles, han quedado en la papelera.
