@@ -17,6 +17,18 @@ En el campo de texto puedes digitar el nombre, o apellido o número de documento
 
 [[img/buscar_formulario.png]]
 
-Para este ejemplo buscaremos información relacionada a un trabajador con nombre Cely Agudelo, vemos que los resultados corresponden al criterio dado:
+Para este ejemplo buscaremos información relacionada a un trabajador con apellido Cely Agudelo, vemos que los resultados corresponden al criterio dado:
 
 [[img/buscar_por_nombre.png]]
+
+Ahora otro ejemplo buscando por el nombre y un rango de tiempo de 15 días:
+
+[[img/buscar_por_nombre_fecha.png]]
+
+Luego de dar aplicar al rango de fecha en el selector de fecha damos clic al botón con el icono de lupa para realizar la búsqueda con los parámetros dados, veremos que los resultados son los esperados:
+
+[[img/buscar_por_nombre_fecha_resultado.png]]
+
+Pulsando en el botón con el icono **x** quitamos los filtros y veremos los datos de forma cronológica, del mas reciente al mas antiguo:
+
+[[img/buscar_sin_filtros.png]]
