@@ -1,6 +1,6 @@
 > El uso del Reporte Calendario para las **Labores Mineras Reportadas** aplica también para las **Novedades Reportadas**, de modo que lo aquí comentado sirve de igual forma para [[Reporte Calendario de Novedades]], la única diferencia es que el color de los puntos que representan un registro en el calendario son **rojos para Novedades** y **verdes para Labores Mineras**.
 
-El **Reporte Calendario de Labores Mineras** presenta las labores mineras reportadas en un calendario, permitiendo identificar de forma mas rápida y gráfica cuando y que tantas labores son realizadas en determinado proyecto por todos o cada trabajador.
+El **Reporte Calendario de Labores Mineras** presenta las labores mineras reportadas en un calendario, permitiendo identificar de forma mas rápida y gráfica cuando y que tantas labores son realizadas en determinado proyecto por todos o cada trabajador en un rango de tiempo específico (el mes en curso por defecto).
 
 Para **acceder al Reporte Calendario de Labores Mineras** damos clic al menú "Reporte de Actividades" de la barra de navegación y seguido dar clic en el submenú al proyecto asignado, para este ejemplo el usuario "Orlando" tiene asignado el "Proyecto Pinos":
 
