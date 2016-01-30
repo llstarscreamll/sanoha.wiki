@@ -1,5 +1,6 @@
 **Intro**
 
+* [Home](home)
 * [Instalación](instalación)
 
 **Manual de Usuario**
