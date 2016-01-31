@@ -16,6 +16,6 @@ Veremos el formulario de actualización de la labor reportada, el cual deberemos
 
 [[img/editar_actividad_formulario_estado_1.png]]
 
-AL igual que en [[Reportar Labor]], si llenas algún campo erróneamente, el sistema de notificará y te mostrará qué exactamente está mal, si todo va bien, la página se recargará y verás un mensaje de éxito confirmando la operación:
+Al igual que en [[Reportar Labor]], si llenas algún campo erróneamente, el sistema de notificará y te mostrará qué exactamente está mal, si todo va bien, la página se recargará y verás un mensaje de éxito confirmando la operación:
 
 [[img/editar_actividad_formulario_mensaje_exito.png]]

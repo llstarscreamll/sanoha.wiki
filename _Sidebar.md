@@ -8,7 +8,7 @@
 **Reporte de Labores Mineras**
 
 * [[Reportar Labor]]
-* [[Ver Labor Minera Reportada]]
+* [[Ver Detalles de Labor Minera Reportada]]
 * [[Editar Labor Reportada]]
 * [[Buscar Registros de Labores Reportadas]]
 * [[Mover a Papelera Labor Reportada]]

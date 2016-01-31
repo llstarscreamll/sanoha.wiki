@@ -77,3 +77,8 @@ También podemos acceder al detalle de la labor minera reportada dando clic en e
 Accedemos dando clic al botón naranja **Día** o dando clic al número de un día en la [Vista Mensual](#vista-mensual) o [Vista Semanal](#vista-semanal), veremos que son cargadas las labores mineras reportadas en el día elegido, desde aquí podremos acceder a los detalles de cada registro dando clic en su respectivo enlace, por ejemplo __3.00 Vagoneta de Carbón a $10630 (c/u) por PABLO ANTONIO PEREZ CARO__:
 
 [[img/reporte_calendario_vista_diaria.png]]
+
+Tal vez de interese leer:
+
+* [[Buscar Registros de Labores Reportadas]]
+* [[Ver Detalles de Labor Minera Reportada]]

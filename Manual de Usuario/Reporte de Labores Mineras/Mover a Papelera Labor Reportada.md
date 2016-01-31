@@ -4,8 +4,8 @@ Para **mover a la papelera una labor minera reportada** damos clic al menú "Rep
 
 Una vez estamos en la página donde se muestran las labores registradas, podemos hacer los siguiente:
 
-* [Mover a papelera una labor a la vez](##mover-a-papelera-una-labor-a-la-vez)
-* [Mover a papelera varias labores a la vez](##mover-a-papelera-varias-labores-a-la-vez)
+* [Mover a papelera una labor a la vez](#mover-a-papelera-una-labor-a-la-vez)
+* [Mover a papelera varias labores a la vez](#mover-a-papelera-varias-labores-a-la-vez)
 
 ## Mover a papelera una labor a la vez
 
